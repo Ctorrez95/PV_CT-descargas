@@ -1,0 +1,19 @@
+{
+ "archivos": {
+  "darwin": {
+   "nombre": "PV_CT_mac-1.1.0",
+   "sha256": "3f0f83c262d0c9d7dbb7a8ce1369e8c5bcb6d52cbd1850872bc153187b5991ba",
+   "tam": 14100034
+  },
+  "windows": {
+   "nombre": "PV_CT-1.1.0.exe",
+   "sha256": "8ce72624384c720b8dad8c5073810e1858bcd0f1c44452a75d16e2884c416bf7",
+   "tam": 14778880
+  }
+ },
+ "fecha": "2026-12-22",
+ "notas": [
+  "Primera versión que se actualiza sola"
+ ],
+ "version": "1.1.0"
+}
